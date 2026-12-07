@@ -9,11 +9,30 @@ Interface **PWA portrait mural** projetada especificamente para tablets fixados 
 
 ---
 
-## Tela em Funcionamento
+## Telas em Funcionamento
 
-<p align="center">
-  <img src="docs/screenshots/tablet-portrait.png" alt="Luna Tablet Portrait Mural" width="420" />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <strong>Quarto &amp; Iluminação</strong><br/>
+      <img src="docs/screenshots/tablet-quarto.png" alt="Luna Tablet - Quarto" width="340" />
+    </td>
+    <td align="center">
+      <strong>Cinema &amp; Mídia</strong><br/>
+      <img src="docs/screenshots/tablet-cinema.png" alt="Luna Tablet - Cinema" width="340" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>PCs &amp; HomeLab</strong><br/>
+      <img src="docs/screenshots/tablet-pcs.png" alt="Luna Tablet - PCs" width="340" />
+    </td>
+    <td align="center">
+      <strong>Casa &amp; Clima</strong><br/>
+      <img src="docs/screenshots/tablet-casa-clima.png" alt="Luna Tablet - Casa e Clima" width="340" />
+    </td>
+  </tr>
+</table>
 
 ---
 
