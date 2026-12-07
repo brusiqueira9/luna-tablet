@@ -1,0 +1,17 @@
+{
+  "name": "luna-tablet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PWA portrait mural para tablet de parede integrado ao Home Assistant",
+  "scripts": {
+    "build": "node construir-kiosk.mjs",
+    "preview": "npx serve dist"
+  },
+  "dependencies": {
+    "home-assistant-js-websocket": "^9.8.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "/luna-painel/kiosk/",
+  "name": "Luna Home Kiosk",
+  "short_name": "Luna",
+  "description": "Painel exclusivo full-kiosk da Luna para tablet Samsung SM-T285M.",
+  "start_url": "/luna-painel/kiosk/index.html",
+  "scope": "/luna-painel/kiosk/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/luna-painel/identidade/favicons/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/luna-painel/identidade/app-icons/luna-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/luna-painel/identidade/app-icons/luna-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/luna-painel/identidade/app-icons/luna-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

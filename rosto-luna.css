@@ -1,0 +1,118 @@
+/* Tracos faciais sobre o fundo natural de cada painel. */
+/* Fusion usa o espaco livre da lateral; o Kiosk acomoda os dois alvos na mesma capsula. */
+.rosto-luna {
+  display: inline-block;
+  flex: none;
+  background: transparent;
+}
+button.rosto-luna-desktop {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: clamp(88px, 13vh, 132px);
+  border-radius: 16px;
+  background: #13161f;
+  color: #f2ede4;
+}
+button.rosto-luna-desktop .visor-luna { width: auto; height: 100%; max-width: 85%; }
+@media (hover: hover) {
+  button.rosto-luna-desktop:hover { background: #191d28; }
+}
+.fab-luna, .sb-btn-luna {
+  box-sizing: border-box;
+  gap: 4px;
+  padding: 4px 16px 4px 6px;
+}
+.fab-luna { height: 66px; }
+.sb-btn-luna { height: 62px; }
+.fab-orbe, .sb-orbe {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 54px;
+  background: transparent;
+  border-radius: 0;
+}
+.fab-orbe canvas, .sb-orbe canvas { display: none; }
+.fab-orbe .rosto-luna, .sb-orbe .rosto-luna { width: 100%; height: 100%; }
+.microfone-luna { width: 17px; height: 17px; flex: none; }
+.carinho-luna, .acionar-voz, button.rosto-luna {
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+}
+.carinho-luna, .acionar-voz {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: inherit;
+  border-radius: 999px;
+  font: inherit;
+}
+.acionar-voz { gap: 8px; min-height: 44px; padding: 0 4px; touch-action: manipulation; }
+.carinho-luna, button.rosto-luna { touch-action: none; }
+.carinho-luna:focus-visible, .acionar-voz:focus-visible, button.rosto-luna:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .carinho-luna, button.rosto-luna { transition: transform .16s ease-out; }
+  .carinho-luna:active, button.rosto-luna:active { transform: scale(.96); }
+}
+
+
+.visor-luna { width:100%; height:100%; display:block; pointer-events:none; fill:currentColor; fill-rule:evenodd; }
+.fab-luna .carinho-luna, .sb-btn-luna .carinho-luna { color: inherit; }
+.visor-luna > g[class] { display:none; }
+.visor-luna > g.pose-repouso { display:inline; }
+.rosto-luna[data-descanso]:not([data-reacao]) .visor-luna > g { display:none; }
+.rosto-luna[data-descanso]:not([data-reacao]) .visor-luna > .pose-descanso { display:inline; }
+.rosto-luna[data-expressao="ouvindo"]:not([data-reacao]) .visor-luna > g { display:none; }
+.rosto-luna[data-expressao="ouvindo"]:not([data-reacao]) .visor-luna > .pose-ouvindo { display:inline; }
+.rosto-luna[data-expressao="respondendo"]:not([data-reacao]) .visor-luna > g { display:none; }
+.rosto-luna[data-expressao="respondendo"]:not([data-reacao]) .visor-luna > .pose-respondendo { display:inline; }
+.rosto-luna[data-expressao="erro"]:not([data-reacao]) .visor-luna > g { display:none; }
+.rosto-luna[data-expressao="erro"]:not([data-reacao]) .visor-luna > .pose-erro { display:inline; }
+.rosto-luna[data-expressao="conectando"]:not([data-reacao]) .visor-luna > g { display:none; }
+.rosto-luna[data-expressao="conectando"]:not([data-reacao]) .visor-luna > .pose-ideia { display:inline; }
+.rosto-luna[data-expressao="processando"]:not([data-reacao]) .visor-luna > g { display:none; }
+.rosto-luna[data-expressao="processando"]:not([data-reacao]) .visor-luna > .pose-ideia { display:inline; }
+.rosto-luna[data-expressao="ferramenta"]:not([data-reacao]) .visor-luna > g { display:none; }
+.rosto-luna[data-expressao="ferramenta"]:not([data-reacao]) .visor-luna > .pose-ideia { display:inline; }
+.rosto-luna[data-reacao="curiosa"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="curiosa"] .visor-luna > .pose-curiosa { display:inline; }
+.rosto-luna[data-reacao="piscadela"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="piscadela"] .visor-luna > .pose-piscadela { display:inline; }
+.rosto-luna[data-reacao="surpresa"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="surpresa"] .visor-luna > .pose-surpresa { display:inline; }
+.rosto-luna[data-reacao="radiante"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="radiante"] .visor-luna > .pose-ideia { display:inline; }
+.rosto-luna[data-reacao="travessa"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="travessa"] .visor-luna > .pose-travessa { display:inline; }
+.rosto-luna[data-reacao="apaixonada"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="apaixonada"] .visor-luna > .pose-apaixonada { display:inline; }
+.rosto-luna[data-reacao="encantada"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="encantada"] .visor-luna > .pose-encantada { display:inline; }
+.rosto-luna[data-reacao="serena"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="serena"] .visor-luna > .pose-serena { display:inline; }
+.rosto-luna[data-reacao="beijinho"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="beijinho"] .visor-luna > .pose-beijinho { display:inline; }
+.rosto-luna[data-reacao="espantada"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="espantada"] .visor-luna > .pose-espantada { display:inline; }
+.rosto-luna[data-reacao="tonta"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="tonta"] .visor-luna > .pose-tonta { display:inline; }
+.rosto-luna[data-reacao="emburrada"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="emburrada"] .visor-luna > .pose-emburrada { display:inline; }
+.rosto-luna[data-reacao="gargalhada"] .visor-luna > g { display:none; }
+.rosto-luna[data-reacao="gargalhada"] .visor-luna > .pose-gargalhada { display:inline; }
+
+@media (prefers-reduced-motion:no-preference) {
+  .visor-luna .olhos { transform-origin:50px 29px; animation:luna-pisca 5.8s infinite; }
+  .rosto-luna[data-reacao] .visor-luna > g { transform-origin:50px 34px; animation:luna-reage .35s ease-out; }
+  .pose-respondendo .boca { transform-origin:50px 41px; animation:luna-fala .54s ease-in-out infinite alternate; }
+  @keyframes luna-pisca { 0%,90%,96%,100% { transform:scaleY(1); } 93% { transform:scaleY(.13); } }
+  @keyframes luna-reage { 0% {transform:scale(.83) translateY(2px)} 65% {transform:scale(1.04)} }
+  @keyframes luna-fala { to { transform:scale(.86,.52); } }
+}
